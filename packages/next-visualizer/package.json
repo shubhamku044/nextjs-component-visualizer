@@ -1,0 +1,29 @@
+{
+  "name": "next-component-visualizer",
+  "version": "0.0.1",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "description": "Visualize Next.js component usage and props",
+  "scripts": {
+    "build": "npm run build:client && tsc",
+    "build:client": "tsup src/client/index.tsx --format iife --out-dir client-dist --no-splitting --target es2015 --platform browser --minify",
+    "dev": "tsc --watch"
+  },
+  "peerDependencies": {
+    "next": ">=13.0.0",
+    "react": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/webpack": "^5.28.5",
+    "next": "^14.0.0",
+    "react": "^18.0.0",
+    "ts-node": "^10.9.2",
+    "tsup": "^8.5.1",
+    "typescript": "^5.0.0",
+    "webpack": "^5.104.1"
+  },
+  "dependencies": {
+    "ts-morph": "^27.0.2"
+  }
+}

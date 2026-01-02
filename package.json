@@ -1,0 +1,11 @@
+{
+  "name": "next-component-visualizer-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "examples/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces"
+  }
+}
